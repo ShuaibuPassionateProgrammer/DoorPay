@@ -1,0 +1,5 @@
+{
+  "name": "DoOrPay",
+  "description": "A high-integrity commitment dApp on Stacks. Stake STX on your goals; complete them to recover your stake, or forfeit it if you fail.",
+  "requestFramePermissions": []
+}
